@@ -16,7 +16,7 @@ export default function Hero() {
             width={1280}
             height={1920}
             priority
-            className="mx-auto w-64 grayscale md:w-80"
+            className="mx-auto w-64 md:w-80"
           />
         </div>
       </div>
