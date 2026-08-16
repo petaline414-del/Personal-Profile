@@ -43,7 +43,7 @@ export default function Hero() {
             </Fragment>
           ))}
         </h1>
-        <div className="w-[80%] md:w-[60%] lg:w-[38%]">
+        <div className="w-48 md:w-64 lg:w-72">
           <Image
             src="/images/portrait.jpg"
             alt="Jingjing"
