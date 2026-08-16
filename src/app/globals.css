@@ -20,7 +20,7 @@ body { background: var(--color-paper); color: var(--color-ink); }
 .hero-word {
   display: inline-block;
   opacity: 0;
-  animation: word-in 0.5s ease-out forwards;
+  animation: word-in 0.7s ease-out forwards;
 }
 
 .highlight {
