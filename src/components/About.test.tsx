@@ -1,4 +1,4 @@
-import { render, screen, fireEvent } from "@testing-library/react";
+import { render, screen } from "@testing-library/react";
 import { describe, it, expect } from "vitest";
 import About from "./About";
 
@@ -9,21 +9,17 @@ describe("About", () => {
     expect(screen.getByText(/brand marketer focused on overseas markets/i)).toBeInTheDocument();
   });
 
-  it("renders the six personality tags", () => {
+  it("renders the six draggable tags", () => {
     render(<About />);
     for (const tag of ["Outgoing", "Approachable", "Travel Lover", "Foodie", "Curious", "Thoughtful"]) {
       expect(screen.getByRole("button", { name: tag })).toBeInTheDocument();
     }
   });
 
-  it("toggles a tag on click", () => {
+  it("renders the drop zone with prompt and counter", () => {
     render(<About />);
-    const btn = screen.getByRole("button", { name: "Curious" });
-    expect(btn).toHaveClass("bg-accent");
-    fireEvent.click(btn);
-    expect(btn).toHaveClass("bg-ink");
-    fireEvent.click(btn);
-    expect(btn).toHaveClass("bg-accent");
+    expect(screen.getByText("Drag tags here ✨")).toBeInTheDocument();
+    expect(screen.getByText("0/6")).toBeInTheDocument();
   });
 
   it("renders the life photo collage", () => {
