@@ -1,19 +1,37 @@
+"use client";
+
+import { useEffect, useState } from "react";
+
 const links = [
   { href: "#about", label: "About" },
-  { href: "#education", label: "Education" },
-  { href: "#experience", label: "Experience" },
-  { href: "#work", label: "Work" },
-  { href: "#ai", label: "AI" },
+  { href: "#work", label: "Works" },
   { href: "#contact", label: "Contact" },
 ];
 
 export default function Navbar() {
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 50);
+    onScroll();
+    window.addEventListener("scroll", onScroll);
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
   return (
-    <nav className="fixed top-0 z-50 flex w-full justify-between px-8 py-5">
-      <a href="#top" className="font-display text-lg font-bold tracking-tight">JINGJING MO</a>
-      <div className="hidden gap-6 md:flex">
+    <nav
+      className={`fixed top-0 z-50 flex w-full justify-between px-8 py-5 transition-colors ${
+        scrolled ? "bg-white/70 backdrop-blur-md" : "bg-transparent"
+      }`}
+    >
+      <a href="#top" className="text-sm font-medium text-ink">
+        Jingjing
+      </a>
+      <div className="flex gap-6">
         {links.map((l) => (
-          <a key={l.href} href={l.href} className="text-sm font-medium text-muted hover:text-accent">{l.label}</a>
+          <a key={l.href} href={l.href} className="text-sm font-medium text-ink hover:opacity-60">
+            {l.label}
+          </a>
         ))}
       </div>
     </nav>

@@ -1,13 +1,32 @@
 @import "tailwindcss";
 
 @theme {
-  --color-paper: #F5F3EE;
-  --color-ink: #111111;
+  --color-paper: #f5f5f0;
+  --color-ink: #1a1a1a;
   --color-muted: #333333;
-  --color-accent: #D4FF00;
+  --color-accent: #c8ff00;
   --font-display: var(--font-space-grotesk), sans-serif;
   --font-body: var(--font-inter), sans-serif;
   --font-hand: var(--font-caveat), cursive;
 }
 
 body { background: var(--color-paper); color: var(--color-ink); }
+
+@keyframes word-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero-word {
+  display: inline-block;
+  opacity: 0;
+  animation: word-in 0.5s ease-out forwards;
+}
+
+.highlight {
+  background: #c8ff00;
+  color: #1a1a1a;
+  border-radius: 3px;
+  padding: 0 0.18em;
+  box-decoration-break: clone;
+}
