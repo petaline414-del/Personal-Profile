@@ -176,7 +176,7 @@ export default function About() {
             {/* 收集框 */}
             <div className="relative w-full lg:w-[280px]">
               {celebrating && (
-                <div className="absolute bottom-full left-1/2 z-30 mb-6 flex -translate-x-1/2 flex-col items-center">
+                <div className="absolute left-full top-1/2 z-30 ml-6 flex -translate-y-1/2 flex-col items-center">
                   {snoopyError ? (
                     <span className="text-[120px] leading-none">🐶</span>
                   ) : (
