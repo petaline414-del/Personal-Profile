@@ -6,32 +6,42 @@ const photos = [
   {
     src: "/images/education/education-1.jpg",
     alt: "Life 1",
-    className:
-      "z-10 aspect-[3/4] w-[150px] -rotate-1 md:absolute md:left-[34%] md:top-[6%] md:w-[34%] md:rotate-3",
+    width: 132,
+    height: 176,
+    imgClass: "h-[128px] w-[96px] md:h-[176px] md:w-[132px]",
+    pos: "left-[30%] top-[6%] z-[3] rotate-[-5deg]",
   },
   {
     src: "/images/education/education-2.jpg",
     alt: "Life 2",
-    className:
-      "z-0 aspect-[2/3] w-[140px] rotate-1 md:absolute md:left-0 md:top-[2%] md:w-[42%] md:-rotate-3",
+    width: 120,
+    height: 180,
+    imgClass: "h-[135px] w-[90px] md:h-[180px] md:w-[120px]",
+    pos: "left-[50%] top-[8%] z-[2] rotate-[7deg] md:left-[54%]",
   },
   {
     src: "/images/education/education-3.jpg",
     alt: "Life 3",
-    className:
-      "z-30 aspect-[2/3] w-[120px] rotate-2 md:absolute md:left-[6%] md:top-[42%] md:w-[26%] md:-rotate-6",
+    width: 150,
+    height: 225,
+    imgClass: "h-[158px] w-[105px] md:h-[225px] md:w-[150px]",
+    pos: "left-[14%] top-[36%] z-[4] rotate-[-8deg] md:left-[16%]",
   },
   {
     src: "/images/education/education-4.jpg",
     alt: "Life 4",
-    className:
-      "z-20 aspect-[3/4] w-[130px] -rotate-2 md:absolute md:left-[64%] md:top-[1%] md:w-[28%] md:rotate-6",
+    width: 132,
+    height: 176,
+    imgClass: "h-[128px] w-[96px] md:h-[176px] md:w-[132px]",
+    pos: "left-[44%] top-[40%] z-[3] rotate-[6deg] md:left-[48%]",
   },
   {
     src: "/images/education/education-5.jpg",
     alt: "Life 5",
-    className:
-      "z-20 aspect-[2/3] w-[115px] rotate-1 md:absolute md:left-[58%] md:top-[47%] md:w-[30%] md:rotate-2",
+    width: 126,
+    height: 189,
+    imgClass: "h-[135px] w-[90px] md:h-[189px] md:w-[126px]",
+    pos: "left-[62%] top-[50%] z-[2] rotate-[-3deg] md:left-[70%]",
   },
 ];
 
@@ -57,19 +67,19 @@ export default function About() {
           </div>
         </div>
 
-        <div className="flex flex-wrap items-center justify-center gap-4 md:block md:relative md:aspect-[5/6]">
+        <div className="relative aspect-[4/5] w-full md:aspect-[5/6]">
           {photos.map((photo) => (
-            <div
-              key={photo.src}
-              className={`relative overflow-hidden rounded-lg border-4 border-white bg-paper shadow-lg ${photo.className}`}
-            >
-              <Image
-                src={photo.src}
-                alt={photo.alt}
-                fill
-                sizes="(max-width: 768px) 45vw, 30vw"
-                className="object-cover"
-              />
+            <div key={photo.src} className={`absolute ${photo.pos}`}>
+              <div className="bg-white p-2 pb-7 shadow-[0_2px_8px_rgba(0,0,0,0.06),0_12px_32px_rgba(0,0,0,0.04)]">
+                <Image
+                  src={photo.src}
+                  alt={photo.alt}
+                  width={photo.width}
+                  height={photo.height}
+                  sizes="(max-width: 768px) 35vw, 150px"
+                  className={`object-cover ${photo.imgClass}`}
+                />
+              </div>
             </div>
           ))}
         </div>
