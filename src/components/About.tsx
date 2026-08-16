@@ -3,11 +3,36 @@ import Image from "next/image";
 const highlights = ["Integrated Marketing", "KOL Marketing", "Marketing Trainee"];
 
 const photos = [
-  { src: "/images/education/education-1.jpg", alt: "Life 1", className: "col-span-3 aspect-[3/4] -rotate-2 md:-mt-4" },
-  { src: "/images/education/education-2.jpg", alt: "Life 2", className: "col-span-2 aspect-[2/3] rotate-2 md:translate-y-6 md:-ml-3" },
-  { src: "/images/education/education-3.jpg", alt: "Life 3", className: "col-span-3 aspect-[2/3] rotate-1 md:-translate-y-4 md:-mt-2" },
-  { src: "/images/education/education-4.jpg", alt: "Life 4", className: "col-span-2 aspect-[3/4] -rotate-3 md:translate-y-8" },
-  { src: "/images/education/education-5.jpg", alt: "Life 5", className: "col-span-3 aspect-[2/3] rotate-2 md:-mt-6 md:-translate-y-2" },
+  {
+    src: "/images/education/education-1.jpg",
+    alt: "Life 1",
+    className:
+      "z-10 aspect-[3/4] w-[150px] -rotate-1 md:absolute md:left-[34%] md:top-[6%] md:w-[34%] md:rotate-3",
+  },
+  {
+    src: "/images/education/education-2.jpg",
+    alt: "Life 2",
+    className:
+      "z-0 aspect-[2/3] w-[140px] rotate-1 md:absolute md:left-0 md:top-[2%] md:w-[42%] md:-rotate-3",
+  },
+  {
+    src: "/images/education/education-3.jpg",
+    alt: "Life 3",
+    className:
+      "z-30 aspect-[2/3] w-[120px] rotate-2 md:absolute md:left-[6%] md:top-[42%] md:w-[26%] md:-rotate-6",
+  },
+  {
+    src: "/images/education/education-4.jpg",
+    alt: "Life 4",
+    className:
+      "z-20 aspect-[3/4] w-[130px] -rotate-2 md:absolute md:left-[64%] md:top-[1%] md:w-[28%] md:rotate-6",
+  },
+  {
+    src: "/images/education/education-5.jpg",
+    alt: "Life 5",
+    className:
+      "z-20 aspect-[2/3] w-[115px] rotate-1 md:absolute md:left-[58%] md:top-[47%] md:w-[30%] md:rotate-2",
+  },
 ];
 
 export default function About() {
@@ -32,17 +57,17 @@ export default function About() {
           </div>
         </div>
 
-        <div className="grid grid-cols-6 items-start gap-3 md:gap-4">
+        <div className="flex flex-wrap items-center justify-center gap-4 md:block md:relative md:aspect-[5/6]">
           {photos.map((photo) => (
             <div
               key={photo.src}
-              className={`relative overflow-hidden rounded-lg bg-paper shadow-lg ${photo.className}`}
+              className={`relative overflow-hidden rounded-lg border-4 border-white bg-paper shadow-lg ${photo.className}`}
             >
               <Image
                 src={photo.src}
                 alt={photo.alt}
                 fill
-                sizes="(max-width: 768px) 50vw, 20vw"
+                sizes="(max-width: 768px) 45vw, 30vw"
                 className="object-cover"
               />
             </div>
