@@ -2,7 +2,7 @@ import { experiences } from "@/data/experience";
 
 export default function Experience() {
   return (
-    <section id="experience" className="px-8 py-24 md:px-16">
+    <section id="experience" className="px-8 py-12 md:px-16">
       <h2 className="font-display text-4xl font-bold md:text-5xl">Experience</h2>
       <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
         {experiences.map((e) => (

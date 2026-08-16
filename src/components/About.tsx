@@ -47,7 +47,7 @@ const photos = [
 
 export default function About() {
   return (
-    <section id="about" className="px-8 py-24 md:px-16">
+    <section id="about" className="px-8 py-12 md:px-16">
       <div className="grid grid-cols-1 gap-12 md:grid-cols-2 md:items-center">
         <div>
           <h2 className="font-display text-4xl font-bold md:text-5xl">
