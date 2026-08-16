@@ -30,3 +30,8 @@ body { background: var(--color-paper); color: var(--color-ink); }
   padding: 0 0.18em;
   box-decoration-break: clone;
 }
+
+@keyframes tag-in {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

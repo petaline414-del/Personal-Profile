@@ -1,6 +1,16 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 
-const highlights = ["Integrated Marketing", "KOL Marketing", "Marketing Trainee"];
+const tags = [
+  { label: "Outgoing", className: "text-base rotate-[-2deg]" },
+  { label: "Approachable", className: "text-sm rotate-[1deg] mt-2" },
+  { label: "Travel Lover", className: "text-base rotate-[-1deg] mt-3" },
+  { label: "Foodie", className: "text-[13px] rotate-[2deg] mt-1" },
+  { label: "Curious", className: "text-sm rotate-[-3deg] mt-2" },
+  { label: "Thoughtful", className: "text-base rotate-[1.5deg]" },
+];
 
 const photos = [
   {
@@ -46,6 +56,39 @@ const photos = [
 ];
 
 export default function About() {
+  const [active, setActive] = useState<Set<string>>(new Set());
+  const [visible, setVisible] = useState(false);
+  const tagAreaRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const el = tagAreaRef.current;
+    if (!el) return;
+    if (typeof IntersectionObserver === "undefined") {
+      setVisible(true);
+      return;
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0].isIntersecting) {
+          setVisible(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.2 },
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
+  const toggle = (label: string) => {
+    setActive((prev) => {
+      const next = new Set(prev);
+      if (next.has(label)) next.delete(label);
+      else next.add(label);
+      return next;
+    });
+  };
+
   return (
     <section id="about" className="px-8 py-12 md:px-16">
       <div className="grid grid-cols-1 gap-12 md:grid-cols-2 md:items-center">
@@ -58,12 +101,28 @@ export default function About() {
             into integrated campaigns and KOL strategies across consumer electronics
             and consumer brands.
           </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            {highlights.map((h) => (
-              <span key={h} className="rounded-full bg-accent px-4 py-2 text-sm font-bold text-ink">
-                {h}
-              </span>
-            ))}
+          <div ref={tagAreaRef} className="mt-10 flex w-[85%] flex-wrap gap-x-3 gap-y-2">
+            {tags.map((tag, i) => {
+              const isActive = active.has(tag.label);
+              return (
+                <button
+                  key={tag.label}
+                  type="button"
+                  onClick={() => toggle(tag.label)}
+                  className={`${tag.className} cursor-pointer rounded-full px-5 py-2 font-medium transition-[background-color,color,translate] duration-200 ${
+                    isActive
+                      ? "bg-ink text-white"
+                      : "bg-accent text-ink hover:-translate-y-0.5 hover:bg-[#b8ee00]"
+                  }`}
+                  style={{
+                    opacity: visible ? 1 : 0,
+                    animation: visible ? `tag-in 0.4s ease-out ${i * 0.1}s forwards` : "none",
+                  }}
+                >
+                  {tag.label}
+                </button>
+              );
+            })}
           </div>
         </div>
 
