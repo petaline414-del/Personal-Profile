@@ -41,7 +41,7 @@ export const experiences: Experience[] = [
     company: "Deckers Brands (HOKA)",
     role: "Dealer Operations Intern",
     period: "May 2024 – Sep 2024",
-    image: "/images/hoka.jpeg",
+    image: "/images/hoka.png",
     tags: ["Sales Analytics", "Competitive Analysis"],
     bullets: [
       "Analyzed sales data for 30+ dealers across regions, processing 3000+ records into monthly/quarterly reports.",

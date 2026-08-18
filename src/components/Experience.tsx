@@ -40,13 +40,13 @@ function FlipCard({ exp }: { exp: Experience }) {
           className="absolute inset-0 overflow-hidden rounded-md bg-white shadow-[0_2px_8px_rgba(0,0,0,0.06)] transition-shadow group-hover:shadow-[0_8px_30px_rgba(0,0,0,0.12),0_24px_60px_rgba(0,0,0,0.10)]"
           style={{ backfaceVisibility: "hidden" }}
         >
-          <div className="relative h-[200px] w-full bg-[#fafafa]">
+          <div className="relative aspect-[3/1] w-full bg-[#fafafa]">
             <Image
               src={exp.image}
               alt={exp.company}
               fill
               sizes="(max-width: 768px) 100vw, 50vw"
-              className="object-contain p-6"
+              className="object-cover"
             />
           </div>
           <div className="p-5">
