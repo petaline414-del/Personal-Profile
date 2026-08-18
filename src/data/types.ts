@@ -2,6 +2,7 @@ export interface Experience {
   company: string;
   role: string;
   period: string;
+  image: string;
   bullets: string[];
   tags: string[];
 }

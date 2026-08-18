@@ -1,13 +1,34 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, fireEvent } from "@testing-library/react";
 import { describe, it, expect } from "vitest";
 import Experience from "./Experience";
 
 describe("Experience", () => {
-  it("renders all four companies", () => {
+  it("renders four flip cards", () => {
     render(<Experience />);
-    expect(screen.getByText("Insta360")).toBeInTheDocument();
-    expect(screen.getByText(/Transsion/)).toBeInTheDocument();
-    expect(screen.getByText(/Titanium/)).toBeInTheDocument();
-    expect(screen.getByText(/Deckers/)).toBeInTheDocument();
+    expect(screen.getAllByRole("button")).toHaveLength(4);
+  });
+
+  it("renders brand images on the front", () => {
+    render(<Experience />);
+    expect(screen.getByAltText("Insta360")).toBeInTheDocument();
+    expect(screen.getByAltText("Transsion (Oraimo)")).toBeInTheDocument();
+    expect(screen.getByAltText("Titanium Technology (Sparkfly)")).toBeInTheDocument();
+    expect(screen.getByAltText("Deckers Brands (HOKA)")).toBeInTheDocument();
+  });
+
+  it("renders company names on both faces", () => {
+    render(<Experience />);
+    expect(screen.getAllByText("Insta360").length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/Transsion/).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/Titanium/).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/Deckers/).length).toBeGreaterThan(0);
+  });
+
+  it("flips on click", () => {
+    render(<Experience />);
+    const card = screen.getAllByRole("button")[0];
+    expect(card).toHaveAttribute("aria-pressed", "false");
+    fireEvent.click(card);
+    expect(card).toHaveAttribute("aria-pressed", "true");
   });
 });
