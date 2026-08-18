@@ -18,7 +18,7 @@ function FlipCard({ exp }: { exp: Experience }) {
 
   return (
     <div
-      className="group h-[400px] cursor-pointer outline-none"
+      className="group h-[500px] cursor-pointer outline-none"
       style={{ perspective: "1200px" }}
       onClick={toggle}
       onKeyDown={onKeyDown}
@@ -40,7 +40,7 @@ function FlipCard({ exp }: { exp: Experience }) {
           className="absolute inset-0 overflow-hidden rounded-md bg-white shadow-[0_2px_8px_rgba(0,0,0,0.06)] transition-shadow group-hover:shadow-[0_8px_30px_rgba(0,0,0,0.12),0_24px_60px_rgba(0,0,0,0.10)]"
           style={{ backfaceVisibility: "hidden" }}
         >
-          <div className="relative aspect-[2/1] w-full bg-[#fafafa]">
+          <div className="relative aspect-[4/3] w-full bg-[#fafafa]">
             <Image
               src={exp.image}
               alt={exp.company}
