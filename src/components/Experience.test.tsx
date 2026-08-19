@@ -12,7 +12,7 @@ describe("Experience", () => {
     render(<Experience />);
     expect(screen.getByAltText("Insta360")).toBeInTheDocument();
     expect(screen.getByAltText("Transsion (Oraimo)")).toBeInTheDocument();
-    expect(screen.getByAltText("Titanium Technology (Sparkfly)")).toBeInTheDocument();
+    expect(screen.getByAltText("Tec-do")).toBeInTheDocument();
     expect(screen.getByAltText("Deckers Brands (HOKA)")).toBeInTheDocument();
   });
 

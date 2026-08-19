@@ -26,7 +26,7 @@ export const experiences: Experience[] = [
     ],
   },
   {
-    company: "Titanium Technology (Sparkfly)",
+    company: "Tec-do",
     role: "Client Operations & Planning Intern",
     period: "Jul 2025 – Dec 2025",
     image: "/images/tecdo.png",
