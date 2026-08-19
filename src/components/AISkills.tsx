@@ -10,7 +10,7 @@ export default function AISkills() {
       {/* Claude Code skills installed from GitHub */}
       <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
         {aiSkills.map((skill) => (
-          <article key={skill.name} className="rounded-2xl border border-ink/10 bg-white p-6">
+          <article key={skill.name} className="rounded-2xl border border-ink/10 bg-white/60 p-6">
             <h3 className="font-display text-xl font-bold text-ink">{skill.name}</h3>
             <p className="mt-2 text-sm text-muted">{skill.description}</p>
           </article>
@@ -28,8 +28,9 @@ export default function AISkills() {
       </div>
 
       {/* Personal note */}
-      <p className="mt-12 font-hand text-3xl leading-snug text-accent md:text-4xl">
-        This website was built with Claude Code, driven by the superpowers skills framework.
+      <p className="mt-12 font-hand text-3xl leading-snug text-ink md:text-4xl">
+        This website was built with <span className="text-accent">Claude Code</span>, driven by the{" "}
+        <span className="text-accent">superpowers</span> skills framework.
       </p>
     </section>
   );
