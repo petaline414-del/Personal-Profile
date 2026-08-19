@@ -40,7 +40,7 @@ function FlipCard({ exp }: { exp: Experience }) {
           style={{ backfaceVisibility: "hidden" }}
         >
           <div
-            className="h-[220px] w-full bg-[#fafafa]"
+            className="h-[220px] w-full bg-white"
             style={{
               backgroundImage: `url(${exp.image})`,
               backgroundSize: "cover",
