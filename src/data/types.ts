@@ -30,3 +30,8 @@ export interface SkillGroup {
   category: string;
   items: string[];
 }
+
+export interface AISkill {
+  name: string;
+  description: string;
+}
