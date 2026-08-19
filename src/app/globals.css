@@ -50,3 +50,12 @@ body { background: var(--color-paper); color: var(--color-ink); }
   0% { border-color: #c8ff00; background-color: rgba(200, 255, 0, 0.12); }
   100% { border-color: #cccccc; background-color: rgba(255, 255, 255, 0.5); }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-word { opacity: 1; animation: none; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
