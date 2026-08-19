@@ -27,14 +27,21 @@ export default function Portfolio() {
               {p.award}
             </p>
             {p.pdf && (
-              <a
-                href={p.pdf}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-4 self-start text-sm font-medium text-ink underline decoration-accent underline-offset-4 hover:text-accent"
-              >
-                View full PDF ↗
-              </a>
+              <div className="mt-6 w-full">
+                <iframe
+                  src={p.pdf}
+                  title={`${p.title} full PDF`}
+                  className="h-[400px] w-full border border-ink/10"
+                />
+                <a
+                  href={p.pdf}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-2 inline-block text-sm font-medium text-ink underline decoration-accent underline-offset-4 hover:text-accent"
+                >
+                  Open in new tab ↗
+                </a>
+              </div>
             )}
           </article>
         ))}
