@@ -17,7 +17,7 @@ function FlipCard({ exp }: { exp: Experience }) {
 
   return (
     <div
-      className="group h-[360px] cursor-pointer outline-none"
+      className="group h-[300px] cursor-pointer outline-none"
       style={{ perspective: "1200px" }}
       onClick={toggle}
       onKeyDown={onKeyDown}
@@ -40,7 +40,7 @@ function FlipCard({ exp }: { exp: Experience }) {
           style={{ backfaceVisibility: "hidden" }}
         >
           <div
-            className="h-[220px] w-full bg-white"
+            className="h-[180px] w-full bg-white"
             style={{
               backgroundImage: `url(${exp.image})`,
               backgroundSize: "cover",
