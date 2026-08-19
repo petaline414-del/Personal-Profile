@@ -20,7 +20,7 @@ describe("Experience", () => {
     render(<Experience />);
     expect(screen.getAllByText("Insta360").length).toBeGreaterThan(0);
     expect(screen.getAllByText(/Transsion/).length).toBeGreaterThan(0);
-    expect(screen.getAllByText(/Titanium/).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/Tec-do/).length).toBeGreaterThan(0);
     expect(screen.getAllByText(/Deckers/).length).toBeGreaterThan(0);
   });
 
