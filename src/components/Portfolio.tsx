@@ -9,7 +9,7 @@ export default function Portfolio() {
   return (
     <section id="work" className="px-8 py-12 md:px-16">
       <h2 className="font-display text-4xl font-bold md:text-5xl">
-        Selected <span className="font-hand text-accent">Projects</span>
+        Selected <span className="font-hand highlight">Projects</span>
       </h2>
       <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-3">
         {projects.map((p) => (

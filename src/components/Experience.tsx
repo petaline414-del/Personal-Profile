@@ -52,7 +52,7 @@ function FlipCard({ exp }: { exp: Experience }) {
           />
           <div className="p-5">
             <h3 className="font-display text-xl font-bold text-ink">{exp.company}</h3>
-            <p className="mt-1 text-sm font-medium text-accent">{exp.role}</p>
+            <p className="mt-1 text-sm font-medium text-muted">{exp.role}</p>
             <p className="mt-1 text-xs text-muted">{exp.period}</p>
           </div>
           <span className="absolute bottom-3 right-4 text-sm text-muted opacity-0 transition-opacity duration-200 group-hover:opacity-100">

@@ -4,7 +4,7 @@ export default function AISkills() {
   return (
     <section id="skills" className="px-8 py-12 md:px-16">
       <h2 className="font-display text-4xl font-bold md:text-5xl">
-        AI &amp; <span className="font-hand text-accent">Skills</span>
+        AI &amp; <span className="font-hand highlight">Skills</span>
       </h2>
 
       {/* Claude Code skills installed from GitHub */}
@@ -29,8 +29,8 @@ export default function AISkills() {
 
       {/* Personal note */}
       <p className="mt-12 font-hand text-3xl leading-snug text-ink md:text-4xl">
-        This website was built with <span className="text-accent">Claude Code</span>, driven by the{" "}
-        <span className="text-accent">superpowers</span> skills framework.
+        This website was built with <span className="highlight">Claude Code</span>, driven by the{" "}
+        <span className="highlight">superpowers</span> skills framework.
       </p>
     </section>
   );

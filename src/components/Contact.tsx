@@ -51,7 +51,7 @@ export default function Contact() {
             EXPLORATION &amp; CONTACT
           </p>
           <h2 className="mt-4 font-display text-4xl font-bold md:text-5xl">
-            Let&apos;s <span className="font-hand text-accent">Talk</span>
+            Let&apos;s <span className="font-hand highlight">Talk</span>
           </h2>
           <p className="mt-4 max-w-md text-lg text-muted">
             Open to overseas brand marketing roles and collaborations — reach out anytime.

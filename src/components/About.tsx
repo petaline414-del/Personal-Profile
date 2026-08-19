@@ -142,7 +142,7 @@ export default function About() {
       <div className="grid grid-cols-1 gap-12 md:grid-cols-2 md:items-start">
         <div>
           <h2 className="font-display text-4xl font-bold md:text-5xl">
-            About <span className="font-hand text-accent">Me</span>
+            About <span className="font-hand highlight">Me</span>
           </h2>
           <p className="mt-6 max-w-2xl text-lg text-muted">
             A brand marketer focused on overseas markets — turning consumer insights
@@ -197,7 +197,7 @@ export default function About() {
                     className="relative mt-3 max-w-[240px] rounded-2xl border border-[#e0e0e0] bg-white px-6 py-4 text-center text-sm text-ink"
                     style={{ animation: "bubble-in 0.4s ease-out 0.3s both" }}
                   >
-                    {"🎉 Congratulations! You've collected all my tags!"}
+                    {"Congratulations! You've collected all my tags!"}
                     <span className="absolute -top-[6px] left-1/2 h-3 w-3 -translate-x-1/2 rotate-45 border-l border-t border-[#e0e0e0] bg-white" />
                   </div>
                   <button

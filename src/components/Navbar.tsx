@@ -32,7 +32,7 @@ export default function Navbar() {
           <a
             key={l.href}
             href={l.href}
-            className="cursor-pointer rounded-full border-2 border-accent px-4 py-1.5 text-sm font-medium text-ink transition hover:bg-accent"
+            className="cursor-pointer rounded-full border-2 border-accent px-4 py-2 text-sm font-medium text-ink transition hover:bg-accent"
           >
             {l.label}
           </a>
