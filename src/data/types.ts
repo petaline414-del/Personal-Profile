@@ -23,6 +23,7 @@ export interface Project {
   summary: string;
   highlights: string[];
   award: string;
+  pdf?: string;
 }
 
 export interface SkillGroup {

@@ -26,6 +26,16 @@ export default function Portfolio() {
             <p className="mt-6 self-start rounded-full bg-accent px-4 py-1.5 text-sm font-bold text-ink">
               {p.award}
             </p>
+            {p.pdf && (
+              <a
+                href={p.pdf}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 self-start text-sm font-medium text-ink underline decoration-accent underline-offset-4 hover:text-accent"
+              >
+                View full PDF ↗
+              </a>
+            )}
           </article>
         ))}
       </div>

@@ -12,6 +12,7 @@ export const projects: Project[] = [
       "Designed capsule sunscreen + gym co-branded trial packs targeting sports scenarios.",
     ],
     award: "National Top 100 (top 0.75%) among 40,000+ participants",
+    pdf: "/pdfs/loreal-brandstorm.pdf",
   },
   {
     title: "Genki Forest Universe Challenge",
@@ -24,6 +25,7 @@ export const projects: Project[] = [
       "Upgraded brand perception through emotional resonance and scene penetration.",
     ],
     award: "Marketing track Top 30 (top 2.7%) among 2,200+ participants",
+    pdf: "/pdfs/genki-forest.pdf",
   },
   {
     title: "Mengniu Youyi C Cup",
@@ -36,5 +38,6 @@ export const projects: Project[] = [
       "Broke through homogeneous functional claims with emotional value positioning.",
     ],
     award: "National Top 30 (top 0.7%) among 2,000+ participants / 400+ teams",
+    pdf: "/pdfs/mengniu-youyi-c.pdf",
   },
 ];
