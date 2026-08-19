@@ -25,11 +25,15 @@ export default function Navbar() {
       }`}
     >
       <a href="#top" className="text-sm font-medium text-ink">
-        Jingjing
+        Jingjing Mo
       </a>
-      <div className="flex gap-6">
+      <div className="flex gap-2">
         {links.map((l) => (
-          <a key={l.href} href={l.href} className="text-sm font-medium text-ink hover:opacity-60">
+          <a
+            key={l.href}
+            href={l.href}
+            className="cursor-pointer rounded-full border-2 border-accent px-4 py-1.5 text-sm font-medium text-ink transition hover:bg-accent"
+          >
             {l.label}
           </a>
         ))}
