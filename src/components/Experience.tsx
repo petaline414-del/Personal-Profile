@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
 import { experiences } from "@/data/experience";
 import type { Experience } from "@/data/types";
 
@@ -40,15 +39,17 @@ function FlipCard({ exp }: { exp: Experience }) {
           className="absolute inset-0 overflow-hidden rounded-md bg-white shadow-[0_2px_8px_rgba(0,0,0,0.06)] transition-shadow group-hover:shadow-[0_8px_30px_rgba(0,0,0,0.12),0_24px_60px_rgba(0,0,0,0.10)]"
           style={{ backfaceVisibility: "hidden" }}
         >
-          <div className="relative h-[220px] w-full bg-[#fafafa]">
-            <Image
-              src={exp.image}
-              alt={exp.company}
-              fill
-              sizes="(max-width: 768px) 100vw, 50vw"
-              className="object-contain"
-            />
-          </div>
+          <div
+            className="h-[220px] w-full bg-[#fafafa]"
+            style={{
+              backgroundImage: `url(${exp.image})`,
+              backgroundSize: "cover",
+              backgroundPosition: "center",
+              backgroundRepeat: "no-repeat",
+            }}
+            role="img"
+            aria-label={exp.company}
+          />
           <div className="p-5">
             <h3 className="font-display text-xl font-bold text-ink">{exp.company}</h3>
             <p className="mt-1 text-sm font-medium text-accent">{exp.role}</p>

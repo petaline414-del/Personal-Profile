@@ -10,10 +10,10 @@ describe("Experience", () => {
 
   it("renders brand images on the front", () => {
     render(<Experience />);
-    expect(screen.getByAltText("Insta360")).toBeInTheDocument();
-    expect(screen.getByAltText("Transsion (Oraimo)")).toBeInTheDocument();
-    expect(screen.getByAltText("Tec-do")).toBeInTheDocument();
-    expect(screen.getByAltText("Deckers Brands (HOKA)")).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: "Insta360" })).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: "Transsion (Oraimo)" })).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: "Tec-do" })).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: "Deckers Brands (HOKA)" })).toBeInTheDocument();
   });
 
   it("renders company names on both faces", () => {
