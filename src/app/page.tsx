@@ -5,6 +5,7 @@ import Education from "@/components/Education";
 import Experience from "@/components/Experience";
 import Portfolio from "@/components/Portfolio";
 import AISkills from "@/components/AISkills";
+import Contact from "@/components/Contact";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
       <Experience />
       <Portfolio />
       <AISkills />
+      <Contact />
     </main>
   );
 }
