@@ -1,4 +1,7 @@
+import dynamic from "next/dynamic";
 import { projects } from "@/data/projects";
+
+const PDFViewer = dynamic(() => import("./PDFViewer"), { ssr: false });
 
 export default function Portfolio() {
   return (
@@ -28,11 +31,7 @@ export default function Portfolio() {
             </p>
             {p.pdf && (
               <div className="mt-6 w-full">
-                <iframe
-                  src={p.pdf}
-                  title={`${p.title} full PDF`}
-                  className="h-[400px] w-full border border-ink/10"
-                />
+                <PDFViewer file={p.pdf} />
                 <a
                   href={p.pdf}
                   target="_blank"
